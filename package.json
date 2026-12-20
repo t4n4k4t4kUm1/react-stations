@@ -34,6 +34,9 @@
     "vite": "^7.3.7",
     "vitest": "4.1.11"
   },
+  "resolutions": {
+    "vite": "7.3.7"
+  },
   "scripts": {
     "dev": "vite",
     "build": "vite build",
